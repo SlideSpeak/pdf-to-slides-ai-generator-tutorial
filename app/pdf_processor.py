@@ -1,6 +1,6 @@
 import os
 import tempfile
-from PyPDF2 import PdfReader
+from pypdf import PdfReader
 from openai import OpenAI
 from typing import List, Dict, Any
 from app.config import settings
